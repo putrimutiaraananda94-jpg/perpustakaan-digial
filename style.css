@@ -1,0 +1,84 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 14px; background: #eeeeee; color: #222; }
+a { color: #1a5fa8; }
+h2 { margin: 0 0 12px; font-size: 20px; border-bottom: 2px solid #1a5fa8; padding-bottom: 6px; }
+h3 { margin: 16px 0 8px; font-size: 16px; }
+
+.topbar { background: #1a5fa8; color: #fff; padding: 10px 20px; display: flex; justify-content: space-between; flex-wrap: wrap; }
+.topbar .logo { font-size: 18px; font-weight: bold; }
+.topbar a { color: #fff; }
+.menu { list-style: none; margin: 0; padding: 0; background: #164f8c; display: flex; flex-wrap: wrap; }
+.menu a { display: block; padding: 9px 16px; color: #fff; text-decoration: none; }
+.menu a:hover, .menu a.aktif { background: #0e3a69; }
+
+.isi { max-width: 1100px; margin: 16px auto; background: #fff; padding: 18px 20px; border: 1px solid #ccc; }
+.footer { text-align: center; font-size: 12px; color: #666; padding: 12px; }
+
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #bbb; padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: #dde6f0; }
+tr:nth-child(even) td { background: #f7f7f7; }
+.tengah { text-align: center; }
+.tabel-wrap { overflow-x: auto; }
+.kecil-tabel { width: auto; min-width: 380px; }
+
+input[type=text], input[type=password], input[type=number], input[type=date], select {
+  padding: 6px; border: 1px solid #999; width: 100%; font-size: 14px; }
+label { display: block; margin: 6px 0 2px; font-weight: bold; }
+.baris { display: flex; gap: 12px; }
+.baris > div { flex: 1; }
+.panel { border: 1px solid #ccc; background: #fafafa; padding: 10px 14px 14px; margin-bottom: 16px; }
+.panel h3 { margin-top: 0; }
+.dua-kolom { display: flex; gap: 16px; }
+.dua-kolom .panel { flex: 1; }
+form.inline { display: flex; gap: 6px; margin-bottom: 8px; }
+form.inline input { width: auto; flex: 1; }
+.cari-form { margin: 10px 0; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.cari-form input[type=text] { width: 280px; }
+.cari-form select, .cari-form input[type=date] { width: auto; }
+
+.btn { display: inline-block; background: #1a5fa8; color: #fff; border: 0; padding: 7px 14px; cursor: pointer; font-size: 14px; text-decoration: none; }
+.btn:hover { background: #0e3a69; }
+.btn.abu { background: #777; }
+.btn.kuning { background: #e0a100; }
+.btn.merah-btn { background: #c0392b; }
+.btn.kecil { padding: 3px 8px; font-size: 12px; }
+td.aksi { white-space: nowrap; }
+td.aksi form { display: inline; }
+form { margin: 0; }
+
+.alert { padding: 8px 12px; margin-bottom: 12px; border: 1px solid; }
+.alert.success { background: #dff0d8; border-color: #8bbf7a; }
+.alert.danger { background: #f8d7da; border-color: #d98a92; }
+.ok { color: #1e7b34; font-weight: bold; }
+.habis { color: #c0392b; font-weight: bold; }
+
+.kotak-info { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.info { flex: 1; min-width: 150px; border: 1px solid #bbb; padding: 10px; background: #f3f7fb; }
+.info b { display: block; font-size: 26px; color: #1a5fa8; }
+.info small { display: block; color: #666; }
+.info.merah b { color: #c0392b; }
+.paging { margin: 10px 0; }
+.paging a { display: inline-block; padding: 3px 8px; border: 1px solid #999; text-decoration: none; margin-right: 2px; }
+.paging a.now { background: #1a5fa8; color: #fff; }
+
+.halaman-login { background: #d8e2ee; }
+.kotak-login { width: 340px; max-width: 92%; margin: 70px auto; background: #fff; border: 1px solid #888; padding: 20px; }
+.kotak-login h2 { font-size: 18px; text-align: center; }
+.kotak-login .btn { width: 100%; margin-top: 12px; }
+.kecil { font-size: 12px; color: #555; }
+.kotak-login .kecil { text-align: center; margin-top: 10px; }
+.judul-cetak { display: none; }
+input.salah, select.salah { border-color: #c0392b; background: #fff0f0; }
+
+@media (max-width: 700px) {
+  .baris, .dua-kolom { flex-direction: column; gap: 0; }
+  .cari-form input[type=text] { width: 100%; }
+  .isi { margin: 0; border: 0; padding: 12px; }
+}
+@media print {
+  .topbar, .menu, .footer, .tidak-dicetak { display: none; }
+  body { background: #fff; }
+  .isi { border: 0; margin: 0; max-width: none; }
+  .judul-cetak { display: block; }
+}
